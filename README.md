@@ -1,15 +1,29 @@
-'''html
-    <div aling="top">
+
+<div aling="top">
     <img align="left" src="https://github.com/user-attachments/assets/2d67a62a-c32b-4c72-8364-bf52d901ea12">
     <img align="left" src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="21%" style="display:inline;"><img align="right" src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="21%" style="display:inline;">
     <img align="left" src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="21%" style="display:inline;"><img align="right" src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="21%" style="display:inline;">
 </div>
 <div class="NoImporta">
 </div>
-'''
-'''md
-Hola soy un desarrollador común que usa modelos de ia sea cli por console, o por chat para hacer los trabajos mas rapidos
-'''
+
+## Herremientas que suelo usar
+|herramientas|
+|---|
+|docker|
+|durdraw|
+|blender|
+|godot|
+|vscodium|
+|console|
+## Agnetes de ia
+|Agentes|
+|---|
+|opencode ai|
+|copilot cli|
+|junie|
+
+
 
 
 
